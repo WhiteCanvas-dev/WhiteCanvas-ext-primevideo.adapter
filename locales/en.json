@@ -1,0 +1,14 @@
+{
+  "primevideoAdapter.searchFilters.site.label": "Site",
+  "primevideoAdapter.metadata.site": "Site",
+  "primevideoAdapter.metadata.title": "Title",
+  "primevideoAdapter.metadata.year": "Year",
+  "primevideoAdapter.metadata.rating": "Rating",
+  "primevideoAdapter.metadata.genre": "Genre",
+  "primevideoAdapter.metadata.seasons": "Seasons",
+  "primevideoAdapter.metadata.cast": "Cast",
+  "primevideoAdapter.metadata.director": "Director",
+  "primevideoAdapter.metadata.creator": "Creator",
+  "primevideoAdapter.metadata.description": "Synopsis",
+  "primevideoAdapter.manifest.description": "An adapter that provides title information from Prime Video pages to web-bookmark."
+}

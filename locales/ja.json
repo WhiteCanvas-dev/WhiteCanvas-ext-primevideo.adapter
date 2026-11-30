@@ -1,0 +1,14 @@
+{
+  "primevideoAdapter.searchFilters.site.label": "サイト",
+  "primevideoAdapter.metadata.site": "サイト",
+  "primevideoAdapter.metadata.title": "作品名",
+  "primevideoAdapter.metadata.year": "年",
+  "primevideoAdapter.metadata.rating": "区分",
+  "primevideoAdapter.metadata.genre": "ジャンル",
+  "primevideoAdapter.metadata.seasons": "シーズン数",
+  "primevideoAdapter.metadata.cast": "出演",
+  "primevideoAdapter.metadata.director": "監督",
+  "primevideoAdapter.metadata.creator": "クリエイター",
+  "primevideoAdapter.metadata.description": "あらすじ",
+  "primevideoAdapter.manifest.description": "Prime Video の作品ページから作品の情報を web-bookmark に提供するアダプター。"
+}

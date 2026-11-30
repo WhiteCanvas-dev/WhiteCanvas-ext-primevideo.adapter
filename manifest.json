@@ -1,0 +1,90 @@
+{
+  "id": "primevideo.adapter",
+  "name": "Prime Video Adapter",
+  "description": "Prime Video の作品ページから作品の情報を web-bookmark に提供するアダプター。",
+  "descriptionKey": "primevideoAdapter.manifest.description",
+  "author": "WhiteCanvas Dev",
+  "version": "0.1.2",
+  "minAppVersion": "0.1.0",
+  "type": "extension",
+  "permissions": [
+    "media:read",
+    "media:write",
+    "metadata:write",
+    "search:write",
+    "net:fetch:*.primevideo.com",
+    "net:fetch:*.amazon.co.jp",
+    "net:fetch:*.amazon.com"
+  ],
+  "hooks": [
+    "app-started",
+    "web-bookmark:registered",
+    "web-bookmark:thumbnail-fallback",
+    "media-indexed",
+    "preview-action"
+  ],
+  "entry": {
+    "js": "plugins/main.js"
+  },
+  "panelStyle": "panel.css",
+  "dependsOn": [
+    "web-bookmark"
+  ],
+  "group": "web-bookmark",
+  "locales": {
+    "ja": "locales/ja.json",
+    "en": "locales/en.json"
+  },
+  "searchFilters": [
+    {
+      "token": "site",
+      "key": "site",
+      "label": "サイト",
+      "labelKey": "primevideoAdapter.searchFilters.site.label",
+      "valueSource": "siteBadges"
+    }
+  ],
+  "metadataLabels": {
+    "site": {
+      "label": "サイト",
+      "labelKey": "primevideoAdapter.metadata.site"
+    },
+    "title": {
+      "label": "作品名",
+      "labelKey": "primevideoAdapter.metadata.title"
+    },
+    "year": {
+      "label": "年",
+      "labelKey": "primevideoAdapter.metadata.year"
+    },
+    "rating": {
+      "label": "区分",
+      "labelKey": "primevideoAdapter.metadata.rating"
+    },
+    "genre": {
+      "label": "ジャンル",
+      "labelKey": "primevideoAdapter.metadata.genre"
+    },
+    "seasons": {
+      "label": "シーズン数",
+      "labelKey": "primevideoAdapter.metadata.seasons"
+    },
+    "cast": {
+      "label": "出演",
+      "labelKey": "primevideoAdapter.metadata.cast"
+    },
+    "director": {
+      "label": "監督",
+      "labelKey": "primevideoAdapter.metadata.director"
+    },
+    "creator": {
+      "label": "クリエイター",
+      "labelKey": "primevideoAdapter.metadata.creator"
+    },
+    "description": {
+      "label": "あらすじ",
+      "labelKey": "primevideoAdapter.metadata.description"
+    }
+  },
+  "icon": "<svg viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"24\" height=\"24\" rx=\"4\" fill=\"#00A8E1\"/><path d=\"M9.5 7.5v9l7-4.5z\" fill=\"#fff\"/></svg>"
+}
