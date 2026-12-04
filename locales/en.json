@@ -10,5 +10,5 @@
   "primevideoAdapter.metadata.director": "Director",
   "primevideoAdapter.metadata.creator": "Creator",
   "primevideoAdapter.metadata.description": "Synopsis",
-  "primevideoAdapter.manifest.description": "An adapter that provides title information from Prime Video pages to web-bookmark."
+  "primevideoAdapter.manifest.description": "Prime Video details for your web bookmarks: title, cast, synopsis, and more."
 }
